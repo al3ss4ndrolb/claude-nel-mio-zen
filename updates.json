@@ -6,6 +6,11 @@
           "version": "1.0.2",
           "update_link": "https://raw.githubusercontent.com/al3ss4ndrolb/claude-nel-mio-zen/main/claude-nel-mio-zen-1.0.2.xpi",
           "update_hash": "sha256:752a3755dc192b62404aa8caed02e258c0a7e7f5d8b16cb796a5870887d28e63"
+        },
+        {
+          "version": "1.0.3",
+          "update_link": "https://raw.githubusercontent.com/al3ss4ndrolb/claude-nel-mio-zen/main/claude-nel-mio-zen-1.0.3.xpi",
+          "update_hash": "sha256:b21e1f053ec54599d8943ad6de605b02d3fdd41caa0fb5933b50c67513d7df80"
         }
       ]
     }
