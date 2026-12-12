@@ -3,11 +3,6 @@
     "claude-nel-mio-zen@local": {
       "updates": [
         {
-          "version": "1.0.2",
-          "update_link": "https://raw.githubusercontent.com/al3ss4ndrolb/claude-nel-mio-zen/main/claude-nel-mio-zen-1.0.2.xpi",
-          "update_hash": "sha256:752a3755dc192b62404aa8caed02e258c0a7e7f5d8b16cb796a5870887d28e63"
-        },
-        {
           "version": "1.0.3",
           "update_link": "https://raw.githubusercontent.com/al3ss4ndrolb/claude-nel-mio-zen/main/claude-nel-mio-zen-1.0.3.xpi",
           "update_hash": "sha256:b21e1f053ec54599d8943ad6de605b02d3fdd41caa0fb5933b50c67513d7df80"
@@ -16,6 +11,11 @@
           "version": "1.0.4",
           "update_link": "https://raw.githubusercontent.com/al3ss4ndrolb/claude-nel-mio-zen/main/claude-nel-mio-zen-1.0.4.xpi",
           "update_hash": "sha256:5b27059c254772d8566e93835320739e70726de1e4fbfe476925d3e854a88cbd"
+        },
+        {
+          "version": "1.0.5",
+          "update_link": "https://raw.githubusercontent.com/al3ss4ndrolb/claude-nel-mio-zen/main/claude-nel-mio-zen-1.0.5.xpi",
+          "update_hash": "sha256:56c857b193e862e68c35acc2dc2640aebe2cca005f9a9341a946fc15132a6606"
         }
       ]
     }
