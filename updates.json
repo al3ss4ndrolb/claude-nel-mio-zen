@@ -1,0 +1,13 @@
+{
+  "addons": {
+    "claude-nel-mio-zen@local": {
+      "updates": [
+        {
+          "version": "1.0.2",
+          "update_link": "https://raw.githubusercontent.com/al3ss4ndrolb/claude-nel-mio-zen/main/claude-nel-mio-zen-1.0.2.xpi",
+          "update_hash": "sha256:752a3755dc192b62404aa8caed02e258c0a7e7f5d8b16cb796a5870887d28e63"
+        }
+      ]
+    }
+  }
+}
